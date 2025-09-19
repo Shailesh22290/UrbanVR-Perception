@@ -1,0 +1,132 @@
+{
+  "total_objects": 52079,
+  "avg_distance": 79.26,
+  "min_distance": 0.11,
+  "max_distance": 250.29,
+  "std_distance": 57.29,
+  "high_risk_objects": 118,
+  "medium_risk_objects": 601,
+  "low_risk_objects": 51360,
+  "class_wise": {
+    "fence": {
+      "count": 197,
+      "avg_distance": 97.06,
+      "min_distance": 5.93,
+      "high_risk_count": 0
+    },
+    "person": {
+      "count": 3616,
+      "avg_distance": 104.61,
+      "min_distance": 0.59,
+      "high_risk_count": 9
+    },
+    "vegetation": {
+      "count": 14210,
+      "avg_distance": 56.13,
+      "min_distance": 0.38,
+      "high_risk_count": 40
+    },
+    "road": {
+      "count": 4850,
+      "avg_distance": 130.7,
+      "min_distance": 0.21,
+      "high_risk_count": 3
+    },
+    "sky": {
+      "count": 3510,
+      "avg_distance": 28.2,
+      "min_distance": 1.08,
+      "high_risk_count": 11
+    },
+    "sidewalk": {
+      "count": 161,
+      "avg_distance": 118.87,
+      "min_distance": 5.4,
+      "high_risk_count": 0
+    },
+    "car": {
+      "count": 7091,
+      "avg_distance": 94.63,
+      "min_distance": 0.11,
+      "high_risk_count": 26
+    },
+    "building": {
+      "count": 8454,
+      "avg_distance": 71.62,
+      "min_distance": 0.59,
+      "high_risk_count": 5
+    },
+    "motorcycle": {
+      "count": 4852,
+      "avg_distance": 109.5,
+      "min_distance": 0.68,
+      "high_risk_count": 16
+    },
+    "rider": {
+      "count": 784,
+      "avg_distance": 108.71,
+      "min_distance": 1.8,
+      "high_risk_count": 3
+    },
+    "bridge": {
+      "count": 1271,
+      "avg_distance": 64.57,
+      "min_distance": 0.68,
+      "high_risk_count": 2
+    },
+    "pole": {
+      "count": 1750,
+      "avg_distance": 44.59,
+      "min_distance": 3.04,
+      "high_risk_count": 0
+    },
+    "vehicle fallback": {
+      "count": 171,
+      "avg_distance": 102.61,
+      "min_distance": 4.07,
+      "high_risk_count": 0
+    },
+    "bus": {
+      "count": 244,
+      "avg_distance": 89.94,
+      "min_distance": 6.11,
+      "high_risk_count": 0
+    },
+    "truck": {
+      "count": 398,
+      "avg_distance": 88.41,
+      "min_distance": 3.67,
+      "high_risk_count": 3
+    },
+    "bicycle": {
+      "count": 102,
+      "avg_distance": 124.16,
+      "min_distance": 17.86,
+      "high_risk_count": 0
+    },
+    "autorickshaw": {
+      "count": 338,
+      "avg_distance": 102.62,
+      "min_distance": 13.41,
+      "high_risk_count": 0
+    },
+    "traffic sign": {
+      "count": 59,
+      "avg_distance": 60.96,
+      "min_distance": 4.0,
+      "high_risk_count": 0
+    },
+    "animal": {
+      "count": 18,
+      "avg_distance": 91.94,
+      "min_distance": 18.03,
+      "high_risk_count": 0
+    },
+    "traffic light": {
+      "count": 3,
+      "avg_distance": 93.36,
+      "min_distance": 59.11,
+      "high_risk_count": 0
+    }
+  }
+}
