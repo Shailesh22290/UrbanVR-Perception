@@ -66,6 +66,7 @@ UrbanVR-Perception/
 ├── convert_dataset.py
 ├── train.py
 ├── features_gen.py
+├── distance.py
 └── requirements.txt
 ```
 
