@@ -18,7 +18,7 @@ The trained model is then used to perform detailed inference, extracting feature
       * **Depth Estimation**: Uses the Depth-Anything-V2 model to calculate the proximity of each detected object.
       * **Speed Calculation**: Estimates the speed of moving objects in pixels/frame, m/s, and km/h.
       * **Semantic Segmentation**: Calculates the percentage of the frame covered by different classes (e.g., road, sky, vegetation).
-  * **Optimized Performance**: The feature extraction pipeline is heavily optimized with batch processing, memory pooling, and vectorized operations for high throughput.
+ 
 
 # Project Workflow
 
@@ -43,12 +43,6 @@ The pipeline is divided into three main stages:
   * **Output**: Two detailed CSV files (`frame_summary.csv` and `object_details.csv`) and optional visual overlays of the processed frames.
 
 # Setup and Installation
-
-### Prerequisites
-
-  * Python 3.8 or higher
-  * Git
-  * NVIDIA GPU with CUDA support (recommended for training and inference)
 
 ### 1\. Project Structure
 
@@ -75,16 +69,10 @@ UrbanVR-Perception/
 It is highly recommended to use a virtual environment to manage dependencies.
 
 ```bash
-# Create a virtual environment
+# virtual environment
 python -m venv venv
-
-# Activate it (Windows)
-.\venv\Scripts\activate
-
-# Activate it (macOS/Linux)
 source venv/bin/activate
 
-# Install the required libraries from the provided file
 pip install -r requirements.txt
 ```
 
@@ -137,12 +125,6 @@ The feature extraction script produces the following outputs in the specified di
   * **`frame_summary.csv`**: Contains one row for each processed frame, detailing object counts and the percentage of the frame covered by each class (e.g., road, sky, vegetation).
   * **`object_details.csv`**: Contains one row for each object detected in each frame, including its `track_id`, `class_name`, `confidence`, estimated `proximity_depth`, and calculated speeds.
   * **`visuals/` (Optional)**: If `--save-visuals` is `True`, this directory contains output images with detection boxes, segmentation masks, and tracking IDs overlaid on the original frames.
-
-# Troubleshooting
-
-  * **CUDA Out of Memory**: Reduce the `--batch` size (e.g., `--batch 1`) or the image size with `--imgsz 416`. Alternatively, switch to a smaller model like `yolov8l-seg.pt`.
-  * **Slow Inference**: Ensure you are using a CUDA-enabled GPU. Increase the `--batch-size` argument in `features_gen.py` if your GPU has sufficient VRAM.
-  * **No Objects Detected**: Verify the `--weights` path in `features_gen.py` is correct. Check the training logs (`results.csv` in the run directory) to ensure the model trained properly and achieved a reasonable mAP score.
 
 # Acknowledgments
 
