@@ -9,7 +9,7 @@ The trained model is then used to perform detailed inference, extracting feature
 [ IDD Dataset ] -> [ convert_dataset.py ] -> [ master_yolo_dataset ] -> [ train.py ] -> [ best.pt model ] -> [ features_gen.py ] -> [ CSV Features & Visuals ]
 ````
 
-# Key Features
+# Features
 
   * **Data Preparation**: Converts the IDD segmentation dataset from its native JSON format to the YOLOv8-segmentation format.
   * **Custom Model Training**: Fine-tunes a `YOLOv8x-seg` model on the custom dataset, optimized for identifying objects and terrain relevant to driving and VR safety (residential, coastal, highway).
