@@ -80,7 +80,7 @@ Follow these steps sequentially to run the full pipeline.
 
 ### Step 1: Convert the IDD Dataset
 
-Run the conversion script from the root of your project directory to create the `master_yolo_dataset` folder.
+Run the convert_dataset.py create the `master_yolo_dataset` folder.
 
 ```bash
 python convert_dataset.py
@@ -88,8 +88,7 @@ python convert_dataset.py
 
 ### Step 2: Train the YOLOv8 Model
 
-Start the training process using the newly created dataset. Customize training parameters like epochs and batch size as needed.
-
+Start the training process using the newly created dataset.
 ```bash
 python train.py --model yolov8x-seg.pt --data master_yolo_dataset/data.yaml --epochs 100 --batch 2 --name vr_safety_training
 ```
@@ -103,7 +102,6 @@ python train.py --model yolov8x-seg.pt --data master_yolo_dataset/data.yaml --ep
 Use the best weights from training to run inference on your dataset of VR frames.
 
 ```bash
-# IMPORTANT: Update the --weights path to match your training run name
 python features_gen.py \
     --input-dir ./Frames_Dataset/ \
     --weights ./runs/segment/vr_safety_training/weights/best.pt \
