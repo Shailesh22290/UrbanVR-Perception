@@ -66,8 +66,6 @@ UrbanVR-Perception/
 
 ### 2\. Dependencies
 
-It is highly recommended to use a virtual environment to manage dependencies.
-
 ```bash
 # virtual environment
 python -m venv venv
@@ -76,7 +74,7 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-# Usage Instructions
+# Usage
 
 Follow these steps sequentially to run the full pipeline.
 
